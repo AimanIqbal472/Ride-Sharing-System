@@ -1,0 +1,41 @@
+0,model_town
+1,satellite_town
+2,wapda_town
+3,dc_colony
+4,peoples_colony
+5,rahwali_cantt
+6,g_magnolia_park
+7,canal_view
+8,city_housing
+9,master_city
+10,punjab_university
+11,gift_university
+12,gujranwala_railway_station
+13,general_bus_stand
+14,sialkot_bypass_bus_terminal
+15,gakhar_bus_stop
+16,rahwali_railway_station
+
+
+DISTANCE:
+model_town - satellite_town (5)
+model_town - wapda_town (7)
+model_town - g_magnolia_park (4)
+satellite_town - dc_colony (6)
+satellite_town - canal_view (8)
+wapda_town - peoples_colony (6)
+wapda_town - city_housing (9)
+dc_colony - peoples_colony (3)
+peoples_colony - rahwali_cantt (7)
+rahwali_cantt - master_city (9)
+rahwali_cantt - rahwali_railway_station (6)
+g_magnolia_park - punjab_university (9)
+canal_view - city_housing (6)
+city_housing - gift_university (11)
+master_city - gujranwala_railway_station (7)
+punjab_university - gujranwala_railway_station (9)
+gift_university - general_bus_stand (6)
+gujranwala_railway_station - general_bus_stand (5)
+general_bus_stand - sialkot_bypass_bus_terminal (5)
+sialkot_bypass_bus_terminal - gakhar_bus_stop (8)
+gakhar_bus_stop - rahwali_railway_station (5)
